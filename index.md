@@ -9,7 +9,7 @@ permalink: /
 ## Quick Links
 
 * **[View My Full Project Portfolio](/projects/)** 🚀
-* **[Download My CV/Resume](https://drive.google.com/file/d/1TFYATlcJBATrAHxWR80_Q5_IW37-USpu/view?usp=sharing)** 📄
+* **[Download My CV/Resume](https://drive.google.com/file/d/1xzjWcnPync3X8i_5z7qqs2_yWPl_x4z4/view?usp=sharing)** 📄
 
 ---
 
