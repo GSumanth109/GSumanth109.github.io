@@ -50,15 +50,6 @@ permalink: /projects/
   </div>
 </div>
 
-<div class="card">
-  <div class="ph">[ placeholder: Gaussian Splatting render ]</div>
-  <div class="body">
-    <h3>Semantic Gaussian Splatting <span class="note">(ongoing)</span></h3>
-    <p>Semantic knowledge integrated into 3D Gaussian parameters for editable digital twins.</p>
-    <ul class="tags"><li>PyTorch</li><li>3D/4D</li></ul>
-  </div>
-</div>
-
 </div>
 
 <p class="note">Work at the Robotics Research Center, IIIT Hyderabad is not listed here as it is covered by an NDA.</p>
