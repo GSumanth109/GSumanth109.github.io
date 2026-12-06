@@ -4,18 +4,45 @@ title: Home
 permalink: /
 ---
 
-<h1>Sumanth Gopisetty</h1>
-<p class="lead">Robotics &amp; ML engineer working on perception, learning-based control, and edge deployment.</p>
+<section class="hero">
+  <div class="hero-text">
+    <h1>Sumanth Gopisetty</h1>
+    <p class="lead">Robotics &amp; ML engineer working on perception, learning-based control, and edge deployment.</p>
+    <p>I build perception and control systems that run on real robots: from low-latency PyTorch inference (60 FPS at 16 ms) to onboard stacks on embedded GPUs. I'm finishing a B.Tech in Electronics &amp; Communication at SRMIST, and I'm currently a research intern at the Robotics Research Center, IIIT Hyderabad. I'm also a PyTorch contributor, with 6 merged PRs across TorchInductor, TorchDynamo, DTensor and the CUDA runtime.</p>
+    <div class="links">
+      <a class="btn primary" href="https://drive.google.com/file/d/1xzjWcnPync3X8i_5z7qqs2_yWPl_x4z4/view?usp=sharing">Resume (PDF)</a>
+      <a class="btn" href="/projects/">Projects</a>
+      <a class="btn" href="https://github.com/GSumanth109">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/sumanth-gopisetty-392176182">LinkedIn</a>
+      <a class="btn" href="mailto:sumanth.gopisetty109@gmail.com">Email</a>
+    </div>
+  </div>
+  <a class="hero-media" href="/dlc-live-pytorch/">
+    <img src="/assets/img/dlc/demo.gif" alt="Real-time pose tracking at 60 FPS">
+    <span>Real-time pose tracking, 60 FPS / 16 ms</span>
+  </a>
+</section>
 
-I build perception and control systems that run on real robots: from low-latency PyTorch inference (60 FPS at 16 ms) to onboard stacks on embedded GPUs. I'm finishing a B.Tech in Electronics & Communication at SRMIST, and I'm currently a research intern at the Robotics Research Center, IIIT Hyderabad. I'm also a PyTorch contributor, with 6 merged PRs across TorchInductor, TorchDynamo, DTensor and the CUDA runtime.
+## Featured projects
 
-<div class="links">
-  <a class="btn primary" href="https://drive.google.com/file/d/1xzjWcnPync3X8i_5z7qqs2_yWPl_x4z4/view?usp=sharing">Resume (PDF)</a>
-  <a class="btn" href="/projects/">Projects</a>
-  <a class="btn" href="https://github.com/GSumanth109">GitHub</a>
-  <a class="btn" href="https://www.linkedin.com/in/sumanth-gopisetty-392176182">LinkedIn</a>
-  <a class="btn" href="mailto:sumanth.gopisetty109@gmail.com">Email</a>
+<div class="cards">
+  <div class="card">
+    <img class="thumb" src="/assets/img/pv/annotated.jpg" alt="Annotated thermal survey frame" loading="lazy">
+    <div class="body"><h3><a href="/pv-thermal-defect-detection/">PV Thermal Defect Detection</a></h3>
+    <p class="metric">92.2% fault recall; 52% less manual review.</p></div>
+  </div>
+  <div class="card">
+    <img class="thumb" src="/assets/img/dlc/demo.gif" alt="DLC-Live-PyTorch demo" loading="lazy">
+    <div class="body"><h3><a href="/dlc-live-pytorch/">DLC-Live-PyTorch</a></h3>
+    <p class="metric">60 FPS at 16 ms, ~4x the baseline.</p></div>
+  </div>
+  <div class="card">
+    <img class="thumb" src="/assets/img/sdr/dashboard.jpg" alt="SDR dashboard" loading="lazy">
+    <div class="body"><h3><a href="/intelligent-sdr/">Intelligent SDR Analyzer</a></h3>
+    <p class="metric">Live Japanese-to-English radio transcription.</p></div>
+  </div>
 </div>
+<p class="note"><a href="/projects/">All projects →</a></p>
 
 ## Experience
 
