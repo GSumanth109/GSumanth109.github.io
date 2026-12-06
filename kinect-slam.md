@@ -4,7 +4,11 @@ title: 3D Mapping with Kinect v1 on ROS 2 Humble
 permalink: /kinect-slam/
 ---
 
-# 🤖 Legacy Sensor Integration for 3D SLAM in ROS2 Humble
+# Legacy Sensor Integration for 3D SLAM in ROS2 Humble
+
+<p class="note"><a href="/projects/">← All projects</a></p>
+
+<figure><div class="ph">[ placeholder: demo image / GIF ]</div><figcaption>Replace with a screenshot, GIF or diagram.</figcaption></figure>
 
 ## Problem Statement & Motivation
 

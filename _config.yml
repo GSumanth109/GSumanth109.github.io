@@ -1,25 +1,16 @@
-# GSumanth109.github.io
-# GitHub Pages Configuration
-title: Sumanth G. | Computer Vision & 3D Perception Researcher
+title: Sumanth Gopisetty
+tagline: Robotics & ML Engineer — Perception, Learning-Based Control, Edge Deployment
 email: sumanth.gopisetty109@gmail.com
-description: "High-Throughput CV, SLAM, and System Integration Portfolio"
-url: "https://GSumanth109.github.io" 
+description: "Portfolio of Sumanth Gopisetty: robotics perception, learning-based control, and edge deployment."
+url: "https://GSumanth109.github.io"
 github_username: GSumanth109
 
-# Theme Selection
-theme: jekyll-theme-hacker
-
-# Build settings
+# Custom minimal dark layout (no remote theme)
 markdown: kramdown
 
-# Navigation Links (This is what creates the menu bar!)
-header_pages:
-  - about.md # Link will display as 'About'
-  - projects.md # Link will display as 'Projects'
-
-# Exclude files from processing
 exclude:
   - Gemfile
-  - Gemfile.loc
-# Google Analytics ID (some themes automatically inject this)
+  - Gemfile.lock
+  - README.md
+
 google_analytics: G-99GTP72R10

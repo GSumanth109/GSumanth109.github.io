@@ -4,7 +4,11 @@ title: Monocular Depth Estimation (3D Spatial Localization)
 permalink: /monocular-3d/
 ---
 
-# 👁️ Real-Time Monocular 3D Spatial Reasoning
+# Real-Time Monocular 3D Spatial Reasoning
+
+<p class="note"><a href="/projects/">← All projects</a></p>
+
+<figure><div class="ph">[ placeholder: demo image / GIF ]</div><figcaption>Replace with a screenshot, GIF or diagram.</figcaption></figure>
 
 ## Problem Statement & Motivation
 

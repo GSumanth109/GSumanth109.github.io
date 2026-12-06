@@ -4,7 +4,11 @@ title: DLC-Live-PyTorch (Real-Time Pose Estimation)
 permalink: /dlc-live-pytorch/
 ---
 
-# ⚡ Real-Time, Low-Latency Pose Estimation (DLC-Live-PyTorch)
+# Real-Time, Low-Latency Pose Estimation (DLC-Live-PyTorch)
+
+<p class="note"><a href="/projects/">← All projects</a></p>
+
+<figure><div class="ph">[ placeholder: demo image / GIF ]</div><figcaption>Replace with a screenshot, GIF or diagram.</figcaption></figure>
 
 ## Problem Statement & Motivation
 

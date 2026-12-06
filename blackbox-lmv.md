@@ -4,7 +4,11 @@ title: Blackbox-for-LMV (Automotive Event Recorder)
 permalink: /blackbox-lmv/
 ---
 
-# 💡 Multi-Modal Vehicular Blackbox System
+# Multi-Modal Vehicular Blackbox System
+
+<p class="note"><a href="/projects/">← All projects</a></p>
+
+<figure><div class="ph">[ placeholder: demo image / GIF ]</div><figcaption>Replace with a screenshot, GIF or diagram.</figcaption></figure>
 
 ## Problem Statement & Motivation
 
@@ -18,7 +22,7 @@ This was a successful proof-of-concept integrating embedded hardware with Comput
 * **Custom Data Logger:** Developed a custom **Python script** that handled serial port communication (UART), data parsing, temporal synchronization, and robust, timestamped **CSV logging**. This ensured data integrity necessary for forensic analysis.
 
 ## Academic Achievement
-Project received a top grade of **10/10** by the course evaluation panel.
+Course project; received the top grade (10/10) from the evaluation panel.
 
 ---
 

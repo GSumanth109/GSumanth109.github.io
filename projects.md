@@ -4,59 +4,61 @@ title: Projects
 permalink: /projects/
 ---
 
-# 🚀 Research & Applied Systems Portfolio
+# Projects
 
-This portfolio showcases projects focused on three core areas relevant to Sony R&D: **Real-Time System Optimization**, **3D/4D Perception & Generation**, and **Full-Stack Hardware Integration**.
+<p class="lead">Selected work in real-time perception, 3D vision and robotics integration.</p>
 
----
+<div class="cards">
 
-## 🔬 Ongoing Research: 3D/4D Generation
+<div class="card">
+  <div class="ph">[ placeholder: pose-tracking demo GIF ]</div>
+  <div class="body">
+    <h3><a href="/dlc-live-pytorch/">DLC-Live-PyTorch</a></h3>
+    <p>Optimized real-time pose estimation for closed-loop control.</p>
+    <p class="metric">60 FPS at 16 ms latency, ~4x the baseline.</p>
+    <ul class="tags"><li>PyTorch</li><li>CUDA</li><li>FP16</li></ul>
+  </div>
+</div>
 
-### Semantic Segmentation in Gaussian Splatting
+<div class="card">
+  <div class="ph">[ placeholder: depth map + distance overlay ]</div>
+  <div class="body">
+    <h3><a href="/monocular-3d/">Monocular 3D Localization</a></h3>
+    <p>Metric distance and angle from a single camera with Depth Anything V2.</p>
+    <p class="metric">30 FPS at 1080p.</p>
+    <ul class="tags"><li>Depth Anything V2</li><li>Calibration</li><li>OpenCV</li></ul>
+  </div>
+</div>
 
-A novel approach integrating **semantic knowledge** directly into **3D representation (GS) parameters** for creating editable digital twins.
-* **Focus:** Enhancing 3D models with semantic context for scene manipulation.
-* **Technologies:** **PyTorch**, **Gaussian Splatting** , 3D/4D Perception.
+<div class="card">
+  <div class="ph">[ placeholder: RTAB-Map point cloud ]</div>
+  <div class="body">
+    <h3><a href="/kinect-slam/">Kinect v1 SLAM on ROS 2</a></h3>
+    <p>Legacy RGB-D sensor integrated with ROS 2 Humble and RTAB-Map.</p>
+    <p class="metric">Stable RGB-D streaming and room-scale 3D mapping.</p>
+    <ul class="tags"><li>ROS 2</li><li>RTAB-Map</li><li>Hardware</li></ul>
+  </div>
+</div>
 
----
+<div class="card">
+  <div class="ph">[ placeholder: Blackbox hardware photo ]</div>
+  <div class="body">
+    <h3><a href="/blackbox-lmv/">Blackbox for LMV</a></h3>
+    <p>Synchronized vehicle telemetry and drowsiness-detection logging.</p>
+    <p class="metric">Raspberry Pi Pico, Python/UART, OpenCV.</p>
+    <ul class="tags"><li>Embedded</li><li>UART</li><li>OpenCV</li></ul>
+  </div>
+</div>
 
-## ⚡ Real-Time & Low Latency Systems
+<div class="card">
+  <div class="ph">[ placeholder: Gaussian Splatting render ]</div>
+  <div class="body">
+    <h3>Semantic Gaussian Splatting <span class="note">(ongoing)</span></h3>
+    <p>Semantic knowledge integrated into 3D Gaussian parameters for editable digital twins.</p>
+    <ul class="tags"><li>PyTorch</li><li>3D/4D</li></ul>
+  </div>
+</div>
 
-### [DLC-Live-Pytorch: Real-Time Pose Estimation](/dlc-live-pytorch/)
+</div>
 
-Developed an optimized pipeline for high-throughput, markerless pose estimation.
-* **🎯 Core Metric:** Achieved **60 FPS** at **16ms latency** (4x faster than state-of-the-art baselines).
-* **🛠️ Technical Highlight:** Implemented a custom **Hotswap Memory Manager** for closed-loop stability in production.
-* **[Read the Full Case Study →](/dlc-live-pytorch/)**
-
----
-
-## 🤖 Robotics & Hardware Integration
-
-### [3D mapping using Kinect V1 with ROS2 humble](/kinect-slam/)
-
-Successfully integrated a legacy RGB-D sensor into a modern robotics operating system for SLAM applications.
-* **🎯 Core Metric:** Enabled stable **RGB-D streaming and SLAM** functionalities. 
-* **🛠️ Technical Highlight:** Solved complex driver incompatibility and performed custom hardware modification for sensor longevity.
-* **[Read the Full Case Study →](/kinect-slam/)**
-
-### [Monocular Depth Estimation using Depth Anything V2](/monocular-3d/)
-
-Created a highly accurate, real-time depth estimation system using a single camera input.
-* **🎯 Core Metric:** Achieved **30 FPS** at 1080p with stable absolute metric distance readings.
-* **🛠️ Technical Highlight:** Developed a custom **non-linear calibration algorithm** to mitigate ambient lighting effects on depth accuracy.
-* **[Read the Full Case Study →](/monocular-3d/)**
-
----
-
-## 💡 Embedded & Multi-Modal Systems
-
-### [Blackbox-for-LMV: Automotive Blackbox System](/blackbox-lmv/)
-
-Designed a reliable, multi-modal embedded system for synchronous vehicle data logging.
-* **🎯 Core Metric:** Synchronous logging of telemetry and computer vision data (drowsiness detection).
-* **🛠️ Technical Highlight:** Designed a custom **Python/UART logging stack** using a Raspberry Pi Pico for low-power operation.
-* **[Read the Full Case Study →](/blackbox-lmv/)**
-
----
-
+<p class="note">Work at the Robotics Research Center, IIIT Hyderabad is not listed here as it is covered by an NDA.</p>
