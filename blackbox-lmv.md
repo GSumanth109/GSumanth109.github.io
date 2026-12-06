@@ -20,9 +20,9 @@ This was a successful proof-of-concept integrating embedded hardware with Comput
 * **Multi-Modal Fusion:** Designed a system to fuse simulated vehicle telemetry data (e.g., brake pressure, acceleration) from a **Raspberry Pi Pico** with Computer Vision-derived data (OpenCV-based drowsiness detection). 
 * **Custom Data Logger:** Developed a custom **Python script** that handled serial port communication (UART), data parsing, temporal synchronization, and robust, timestamped **CSV logging**. This ensured data integrity necessary for forensic analysis.
 
-<figure><img src="/assets/img/blackbox/blackbox-1.jpg" alt="Logged telemetry output." loading="lazy"><figcaption>Logged telemetry output.</figcaption></figure>
-<figure><img src="/assets/img/blackbox/blackbox-2.jpg" alt="Impact severity and alertness estimation." loading="lazy"><figcaption>Impact severity and alertness estimation.</figcaption></figure>
-<figure><img src="/assets/img/blackbox/blackbox-3.jpg" alt="Drowsiness detection from webcam input." loading="lazy"><figcaption>Drowsiness detection from webcam input.</figcaption></figure>
+<figure><img src="/assets/img/blackbox/blackbox-1.jpg" alt="Prototype: Raspberry Pi Pico with six potentiometers simulating vehicle sensors." loading="lazy"><figcaption>Prototype: Raspberry Pi Pico with six potentiometers simulating vehicle sensors.</figcaption></figure>
+<figure><img src="/assets/img/blackbox/blackbox-2.jpg" alt="Live serial output of potentiometer readings and impact level on the PC." loading="lazy"><figcaption>Live serial output of potentiometer readings and impact level on the PC.</figcaption></figure>
+<figure><img src="/assets/img/blackbox/blackbox-3.jpg" alt="Time-synchronized Excel log with drowsiness flag and impact severity." loading="lazy"><figcaption>Time-synchronized Excel log with drowsiness flag and impact severity.</figcaption></figure>
 
 ## Academic Achievement
 Course project; received the top grade (10/10) from the evaluation panel.
