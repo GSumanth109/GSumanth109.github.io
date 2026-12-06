@@ -50,3 +50,5 @@ figcaption{color:var(--muted);font-size:.85rem;margin-top:.4rem}
 .site-footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
 .note{color:var(--muted);font-size:.9rem}
 @media(max-width:560px){.tl li{grid-template-columns:1fr;gap:.1rem}h1{font-size:1.6rem}}
+.card .thumb{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-bottom:1px solid var(--border);background:#10141a}
+figure img{display:block;width:100%;height:auto;border:1px solid var(--border);border-radius:8px}

@@ -6,12 +6,22 @@ permalink: /projects/
 
 # Projects
 
-<p class="lead">Selected work in real-time perception, 3D vision and robotics integration.</p>
+<p class="lead">Selected work in real-time perception, signal processing and applied ML.</p>
 
 <div class="cards">
 
 <div class="card">
-  <div class="ph">[ placeholder: pose-tracking demo GIF ]</div>
+  <img class="thumb" src="/assets/img/pv/annotated.jpg" alt="Annotated thermal survey frame" loading="lazy">
+  <div class="body">
+    <h3><a href="/pv-thermal-defect-detection/">PV Thermal Defect Detection</a></h3>
+    <p>Turns aerial thermal survey frames into a prioritised repair work order for solar farms.</p>
+    <p class="metric">92.2% fault recall, 52% of the survey removed from manual review.</p>
+    <ul class="tags"><li>PyTorch</li><li>Computer vision</li><li>Web UI</li></ul>
+  </div>
+</div>
+
+<div class="card">
+  <img class="thumb" src="/assets/img/dlc/demo.gif" alt="DLC-Live-PyTorch demo" loading="lazy">
   <div class="body">
     <h3><a href="/dlc-live-pytorch/">DLC-Live-PyTorch</a></h3>
     <p>Optimized real-time pose estimation for closed-loop control.</p>
@@ -21,30 +31,30 @@ permalink: /projects/
 </div>
 
 <div class="card">
-  <div class="ph">[ placeholder: depth map + distance overlay ]</div>
+  <img class="thumb" src="/assets/img/sdr/dashboard.jpg" alt="SDR dashboard" loading="lazy">
   <div class="body">
-    <h3><a href="/monocular-3d/">Monocular 3D Localization</a></h3>
-    <p>Metric distance and angle from a single camera with Depth Anything V2.</p>
-    <p class="metric">30 FPS at 1080p.</p>
-    <ul class="tags"><li>Depth Anything V2</li><li>Calibration</li><li>OpenCV</li></ul>
+    <h3><a href="/intelligent-sdr/">Intelligent SDR Signal Analyzer</a></h3>
+    <p>FM reception with adaptive noise profiling and live Japanese-to-English transcription.</p>
+    <p class="metric">Custom GNU Radio OOT blocks, RTL-SDR, Vosk.</p>
+    <ul class="tags"><li>GNU Radio</li><li>DSP</li><li>Speech-to-text</li></ul>
   </div>
 </div>
 
 <div class="card">
-  <div class="ph">[ placeholder: RTAB-Map point cloud ]</div>
+  <div class="ph">[ placeholder: depth + distance overlay ]</div>
   <div class="body">
-    <h3><a href="/kinect-slam/">Kinect v1 SLAM on ROS 2</a></h3>
-    <p>Legacy RGB-D sensor integrated with ROS 2 Humble and RTAB-Map.</p>
-    <p class="metric">Stable RGB-D streaming and room-scale 3D mapping.</p>
-    <ul class="tags"><li>ROS 2</li><li>RTAB-Map</li><li>Hardware</li></ul>
+    <h3><a href="/object-tracking/">Object Tracking with Angle &amp; Distance</a></h3>
+    <p>Distance and angle of a detected face from a single camera using Depth Anything V2.</p>
+    <p class="metric">20-25 FPS at 1080p on an RTX 4070 Ti Super.</p>
+    <ul class="tags"><li>Depth Anything V2</li><li>MediaPipe</li><li>OpenCV</li></ul>
   </div>
 </div>
 
 <div class="card">
-  <div class="ph">[ placeholder: Blackbox hardware photo ]</div>
+  <img class="thumb" src="/assets/img/blackbox/blackbox-1.jpg" alt="Blackbox output" loading="lazy">
   <div class="body">
     <h3><a href="/blackbox-lmv/">Blackbox for LMV</a></h3>
-    <p>Synchronized vehicle telemetry and drowsiness-detection logging.</p>
+    <p>Low-cost event data recorder: telemetry logging, impact severity and drowsiness detection.</p>
     <p class="metric">Raspberry Pi Pico, Python/UART, OpenCV.</p>
     <ul class="tags"><li>Embedded</li><li>UART</li><li>OpenCV</li></ul>
   </div>

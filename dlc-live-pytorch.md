@@ -8,7 +8,7 @@ permalink: /dlc-live-pytorch/
 
 <p class="note"><a href="/projects/">← All projects</a></p>
 
-<figure><div class="ph">[ placeholder: demo image / GIF ]</div><figcaption>Replace with a screenshot, GIF or diagram.</figcaption></figure>
+<figure><img src="/assets/img/dlc/demo.gif" alt="Real-time pose tracking demo." loading="lazy"><figcaption>Real-time pose tracking demo.</figcaption></figure>
 
 ## Problem Statement & Motivation
 
